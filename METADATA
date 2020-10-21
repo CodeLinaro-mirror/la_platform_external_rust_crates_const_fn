@@ -1,0 +1,19 @@
+name: "const_fn"
+description: "An attribute for easy generation of const functions with conditional compilations."
+third_party {
+  url {
+    type: HOMEPAGE
+    value: "https://crates.io/crates/const_fn"
+  }
+  url {
+    type: ARCHIVE
+    value: "https://static.crates.io/crates/const_fn/const_fn-0.4.2.crate"
+  }
+  version: "0.4.2"
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2020
+    month: 10
+    day: 21
+  }
+}
