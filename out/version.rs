@@ -1,5 +1,1 @@
-Version {
-    minor: 46,
-    patch: 0,
-    nightly: true,
-}
+Version { minor: 46, nightly: true }
